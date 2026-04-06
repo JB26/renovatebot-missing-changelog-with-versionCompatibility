@@ -6,11 +6,11 @@ Then replace the current `h1` with the Renovate Issue/Discussion number.
 
 ## Current behavior
 
-Explain the current behavior here.
+No changelog is loaded from github if versionCompatibility is used.
 
 ## Expected behavior
 
-Explain the expected behavior here.
+Changelogs are loaded from github if versionCompatibility is used.
 
 ## Link to the Renovate issue or Discussion
 

@@ -1,1 +1,15 @@
-{}
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+      "config:best-practices"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "ghcr.io/linuxserver/prowlarr"
+      ],
+      "sourceUrl": "https://github.com/Prowlarr/Prowlarr",
+      "versionCompatibility": "^(?<compatibility>.*)-(?<version>.*)$"
+    }
+  ] 
+}
